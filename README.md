@@ -2,11 +2,21 @@
 
 Songs from words, on your own machine, and a room for the spoken word beside them. On Linux first; on Windows natively and on a Mac, as a beta.
 
-[The Studio](https://github.com/igrbible/Ruach_Studio) · [The Wiki](https://github.com/igrbible/Ruach_Studio/wiki) · [The visiting card](https://ruachstudio.art) · [Latest release: 2.1.0](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.1.0) · [Our model, the 4.6B](https://ftw.ruachstudio.art)
+[The Studio](https://github.com/igrbible/Ruach_Studio) · [The Wiki](https://github.com/igrbible/Ruach_Studio/wiki) · [The visiting card](https://ruachstudio.art) · [Latest release: 2.1.2](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.1.2) · [Our model, the 4.6B](https://ftw.ruachstudio.art)
 
 [Awesome YUE2](https://github.com/igrbible/Awesome-YUE2): our curated list of everything the YuE2 community has made.
 
-### New in 2.1.0: a model of our own, the default
+### New in 2.1.2: your own LoRA on our 4.6B, and an equalizer in the player
+
+Out on 7 December 2026.
+
+- **Train your own LoRA on YuE2-RS-FTW-4.6B**, the Studio's default model ([#29](https://github.com/igrbible/Ruach_Studio/issues/29)). The Trainer asks which base to train on and fetches the 4.6B's trainer file from Engine → Models. An adapter made for the 28-layer 3B is flagged and muted on the 38-layer model, with the reason.
+- **An equalizer in the player and the compare window**: 30 bands, presets that say what they do, linked faders, and 0 dB that stays at 0 dB. It is played by the browser's own player, and is bypassed by default.
+- **Opus 192** for a slow line, the Narrator's moods, a torn intro filled at a click, and 2.1.1's fix for the RTX 50 series.
+
+[The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.1.2) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
+
+### 2.1.0: a model of our own, the default
 
 Out on 3 December 2026. Every song the Studio sang until now came from m-a-p's YuE2-3B or a fine-tune of it; 2.1.0 sings on a model we grew ourselves.
 
@@ -20,6 +30,12 @@ Before it, 2.1.0-rc3 brought the Studio to Windows natively: [its article](https
 
 The whole story: [Ruach Studio 2.1.0 in Discussions](https://github.com/igrbible/Ruach_Studio/discussions/25) · [the downloads](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.1.0) · [the Studio's card](https://ruachstudio.art).
 
-### Tip of the week: a stem through an amp
+### Tip of the week: which decoder for which weights
 
-In the Refiner, split a take's stems, open the **Amp (NAM)** step on the guitar or the bass, and pick one of the ten captures that come with the Studio. Leave **Cabinet** on *Auto*, set **Drive** and **Dry/wet** by ear, and the amp's sound lands as a lane of its own in the DAW, with the dry stem untouched. Got a `.nam` of your own? **Add capture…** takes it. Step by step: [Playing a stem through an amp](https://github.com/igrbible/Ruach_Studio/wiki/Playing-a-stem-through-an-amp).
+This week we measured why the 4.6B can sound harsh and gritty at the top. On real music our decoder is faithful: RS x3 v1 renders a real track's latents within about half a decibel of the original. The 4.6B's extra brightness, about 4 dB more than real music above 4 kHz and wider in the stereo side, is already in the latents the model writes, and the decoder passes it on. So:
+
+- **With YuE2-RS-FTW-4.6B, decode with RS x3 v2.** Its second branch was trained with a gentler weight on the highs, and with the 4.6B it sounds gentler and less harsh to our ears. In the Musician choose *VAE* → **RS x3 v2**. A take you already have can be decoded again from its own latents in seconds.
+- **With the RS-TW and RS-FW fine-tunes of the 3B, keep RS x3 v1**, the Studio's default.
+- **If the top still bites**, try the player's equalizer: *De-harsh 6–16 kHz* or the lighter *Tame sand*. The take itself stays untouched.
+
+The real fix belongs in the model, and v2 of the 4.6B weights is on its way.
