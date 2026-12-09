@@ -30,12 +30,13 @@ Before it, 2.1.0-rc3 brought the Studio to Windows natively: [its article](https
 
 The whole story: [Ruach Studio 2.1.0 in Discussions](https://github.com/igrbible/Ruach_Studio/discussions/25) · [the downloads](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.1.0) · [the Studio's card](https://ruachstudio.art).
 
-### Tip of the week: which decoder for which weights
+### Tip of the day: which decoder for what, now with RS x3 v3.1 and v3.2
 
-This week we measured why the 4.6B can sound harsh and gritty at the top. On real music our decoder is faithful: RS x3 v1 renders a real track's latents within about half a decibel of the original. The 4.6B's extra brightness, about 4 dB more than real music above 4 kHz and wider in the stereo side, is already in the latents the model writes, and the decoder passes it on. So:
+On 9 December 2026 two more releases of our decoder went up on Hugging Face, **YuE2-VAE-RS x3_v3.1** and **x3_v3.2**: x3_v1 trained further for cleaner highs, float32 only, with their measures and costs on [the card](https://huggingface.co/goldhub/YuE2-RS-Finetunes). Which decoder for what:
 
-- **With YuE2-RS-FTW-4.6B, decode with RS x3 v2.** Its second branch was trained with a gentler weight on the highs, and with the 4.6B it sounds gentler and less harsh to our ears. In the Musician choose *VAE* → **RS x3 v2**. A take you already have can be decoded again from its own latents in seconds.
-- **With the RS-TW and RS-FW fine-tunes of the 3B, keep RS x3 v1**, the Studio's default.
-- **If the top still bites**, try the player's equalizer: *De-harsh 6–16 kHz* or the lighter *Tame sand*. The take itself stays untouched.
+- **With YuE2-RS-FTW-4.6B, RS x3 v2**: gentler and less harsh in the highs. In the Musician choose the decoder (*VAE*) **RS x3 v2**; a take you already have decodes again from its own latents in seconds.
+- **With the RS-TW and RS-FW fine-tunes of the 3B, RS x3 v1**, the Studio's default.
+- **x3_v3.1**: v1 with cleaner highs at almost no cost in fidelity (SI-SDR 7.82 dB against v1's 7.85); it passed every guard of its training.
+- **x3_v3.2**: cleaner highs still, paid for in waveform fidelity (SI-SDR 6.39 dB) and with one guard failed; chosen by ear. To our ears both v3 releases clean up some of a live or worn recording's junk, with a little more squeak at the top.
 
-The real fix belongs in the model, and v2 of the 4.6B weights is on its way.
+Ruach Studio 2.1.2 fetches v1 and v2 (Engine → Models and LoRAs → *Our decoders*); v3.1 and v3.2 join them in the next release. In ComfyUI and PyTorch they work today with [the kit](https://huggingface.co/goldhub/YuE2-RS-Finetunes/tree/main/VAE-RS/kit): in ComfyUI through its node pack `comfyui-yue2-vae-rs` (*YuE2 VAE-RS Loader* and *YuE2 VAE-RS Decode*); `comfyui-native.patch` is for building the decoder into ComfyUI itself, since unpatched ComfyUI silently drops the 210 tensors of the new units from a checkpoint that bundles it.
