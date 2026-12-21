@@ -2,11 +2,22 @@
 
 Songs from words, on your own machine, and a room for the spoken word beside them. On Linux first; on Windows natively and on a Mac, as a beta.
 
-[The Studio](https://github.com/igrbible/Ruach_Studio) · [The Wiki](https://github.com/igrbible/Ruach_Studio/wiki) · [The visiting card](https://ruachstudio.art) · [Latest release: 2.2.0](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.0) · [Our model, the 4.6B v2](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2) · [How it was grown](https://ftw.ruachstudio.art)
+[The Studio](https://github.com/igrbible/Ruach_Studio) · [The Wiki](https://github.com/igrbible/Ruach_Studio/wiki) · [The visiting card](https://ruachstudio.art) · [Latest release: 2.2.1](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.1) · [Our model, the 4.6B v2](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2) · [How it was grown](https://ftw.ruachstudio.art)
 
 [Awesome YUE2](https://github.com/igrbible/Awesome-YUE2): our curated list of everything the YuE2 community has made.
 
-### New in 2.2.0: YuE2-RS-FTW-4.6B v2 and the 256 chain
+### New in 2.2.1: a version B of every take, designed words on the film
+
+Out on 20 December 2026.
+
+- **Auto-EQ**: a switch under the Style, off by default, makes an equalized version B of each new take beside the untouched A, its preset picked by the style.
+- **The Videographer's designed words**: five looks for the title card, the sung line, the lower third, the section's marker and the end card; the sung word lights up by its own time; Hebrew runs right to left.
+- **A Studio that stays up**: a full graphics card, or a song too long for the engine's cache, fails that one song with its reason, and the queue goes on.
+- **Windows 11 and the Mac (beta)**: the Windows zip is the very build of our Windows 11 soak; the Mac package for Apple Silicon is back as a beta ([#41](https://github.com/igrbible/Ruach_Studio/issues/41)).
+
+[The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.1) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
+
+### 2.2.0: YuE2-RS-FTW-4.6B v2 and the 256 chain
 
 Out on 15 December 2026.
 
@@ -17,38 +28,18 @@ Out on 15 December 2026.
 
 [The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.0) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
 
-### 2.1.2: your own LoRA on our 4.6B, and an equalizer in the player
+Earlier releases, 2.1.2 (your own LoRA on our 4.6B, an equalizer in the player) and 2.1.0 (our own model, the default) among them: [all releases](https://github.com/igrbible/Ruach_Studio/releases).
 
-Out on 7 December 2026.
+### Tip of the week: let Auto-EQ make a version B
 
-- **Train your own LoRA on YuE2-RS-FTW-4.6B**, the Studio's default model ([#29](https://github.com/igrbible/Ruach_Studio/issues/29)). The Trainer asks which base to train on and fetches the 4.6B's trainer file from Engine → Models. An adapter made for the 28-layer 3B is flagged and muted on the 38-layer model, with the reason.
-- **An equalizer in the player and the compare window**: 30 bands, presets that say what they do, linked faders, and 0 dB that stays at 0 dB. It is played by the browser's own player, and is bypassed by default.
-- **Opus 192** for a slow line, the Narrator's moods, a torn intro filled at a click, and 2.1.1's fix for the RTX 50 series.
+In the Musician, under the Style, turn on **Auto-EQ on denoise**. Each new take then comes with a second, equalized version under the same card, behind its **EQ** button; version A stays the take as it was sung, untouched. The preset follows the word your style ends on, so *christian rock*, *industrial metal* and *jazz ballad* each get their own curve.
 
-[The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.1.2)
+For a take you already have, open its menu and choose **EQ Transformation Preview…**: hear every preset on that take and keep the one you like as its version B. The Refiner's **Equalizer** step has the same presets for a stem or a mix.
 
-### 2.1.0: a model of our own, the default
+### Our recommendations
 
-Out on 3 December 2026. Every song the Studio sang until now came from m-a-p's YuE2-3B or a fine-tune of it; 2.1.0 sings on a model we grew ourselves.
-
-- **YuE2-RS-FTW-4.6B (v1, Early Preview) is the default.** YuE2-3B grown by us in depth from 28 to 38 layers and trained further on music, with our YuE2-VAE-RS x3 v1 decoding every new take. It runs on your own card, Q8_0 from 7 GB and Q6_K from 4.5 GB; the processor and smaller cards keep m-a-p's YuE2-3B Q5_K_M, by design. v1 is an early preview: the weights will be updated in v2.
-- **Open weights.** BF16 and GGUF at BF16, Q8_0 and Q6_K on [Hugging Face](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B), under CC BY-NC-SA 4.0. The Studio's code stays AGPL.
-- **Hear it before you install.** [ftw.ruachstudio.art](https://ftw.ruachstudio.art) tells how it was grown, and [the Ring Space](https://huggingface.co/spaces/goldhub/YuE2-RS-FTW-4.6B-Ring) puts its takes of twenty public cards beside other generators' takes of the same cards.
-- **The DAW, a tool of its own**: a project from nothing, your own MIDI files as lanes, the Refiner's steps as a chain on a lane, a bus or the master.
-- **Songs fit the card again**: the music's cache is sized to the song, so a long song beside the 4.6B takes 6.3 GB of it instead of 10.9.
-
-Before it, 2.1.0-rc3 brought the Studio to Windows natively: [its article](https://github.com/igrbible/Ruach_Studio/discussions/18).
-
-The whole story: [Ruach Studio 2.1.0 in Discussions](https://github.com/igrbible/Ruach_Studio/discussions/25) · [the downloads](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.1.0) · [the Studio's card](https://ruachstudio.art).
-
-### Tip of the day: which decoder for what
-
-On 9 December 2026 two more releases of our decoder went up on Hugging Face, **YuE2-VAE-RS x3_v3.1** and **x3_v3.2**: x3_v1 trained further for cleaner highs, float32 only, with their measures and costs on [the card](https://huggingface.co/goldhub/YuE2-RS-Finetunes). Which decoder for what:
-
-- **On an NVIDIA card, the 256 chain** (2.2.0's default for every new take): it hums like x3 v1 and v2 and leaves far fewer holes in the mids; its output is unclipped float, so leave about −1 dB of headroom if you master.
-- **With YuE2-RS-FTW-4.6B on the processor, RS x3 v2**: gentler and less harsh in the highs. In the Musician choose the decoder (*VAE*) **RS x3 v2**; a take you already have decodes again from its own latents in seconds.
-- **With the RS-TW and RS-FW fine-tunes of the 3B, RS x3 v1**, the Studio's default.
-- **x3_v3.1**: v1 with cleaner highs at almost no cost in fidelity (SI-SDR 7.82 dB against v1's 7.85); it passed every guard of its training.
-- **x3_v3.2**: cleaner highs still, paid for in waveform fidelity (SI-SDR 6.39 dB) and with one guard failed; chosen by ear. To our ears both v3 releases clean up some of a live or worn recording's junk, with a little more squeak at the top.
-
-Ruach Studio 2.2.0 fetches them all (Engine → Models → *Our decoders*). In ComfyUI and PyTorch they work today with [the kit](https://huggingface.co/goldhub/YuE2-RS-Finetunes/tree/main/VAE-RS/kit): in ComfyUI through its node pack `comfyui-yue2-vae-rs` (*YuE2 VAE-RS Loader* and *YuE2 VAE-RS Decode*); `comfyui-native.patch` is for building the decoder into ComfyUI itself, since unpatched ComfyUI silently drops the 210 tensors of the new units from a checkpoint that bundles it.
+- **An NVIDIA card with 8 GB or more**: YuE2-RS-FTW-4.6B v2 at Q8_0 (from 7 GB), the default Heun at 64 steps, and the 256 chain for every new take (Engine → Models → «Our decoders»). The chain's output is unclipped float: leave about −1 dB of headroom if you master.
+- **A smaller card or the processor**: m-a-p's YuE2-3B Q5_K_M, the Studio's choice there by design. On a CPU, pick *Multistep · AB2* under *Sampling and Denoising → Solver*: Heun 64 makes two model calls a step, and a 30 s song can take an hour.
+- **The 4.6B on the processor**: decode with RS x3 v2, gentler in the highs.
+- **Your own voice or style**: train a LoRA on the 4.6B in the Trainer (Linux), and keep its weight low, so it colours the song without drowning the words.
+- **Compare by ear**: put two to four takes of one song side by side in the compare window; one listen on good headphones tells more than any single number.
