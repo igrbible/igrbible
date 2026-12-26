@@ -2,20 +2,21 @@
 
 Songs from words, on your own machine, and a room for the spoken word beside them. On Linux first; on Windows natively and on a Mac, as a beta.
 
-[The Studio](https://github.com/igrbible/Ruach_Studio) · [The Wiki](https://github.com/igrbible/Ruach_Studio/wiki) · [The visiting card](https://ruachstudio.art) · [Latest release: 2.2.1](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.1) · [Our model, the 4.6B v2](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2) · [How it was grown](https://ftw.ruachstudio.art)
+[The Studio](https://github.com/igrbible/Ruach_Studio) · [The Wiki](https://github.com/igrbible/Ruach_Studio/wiki) · [The visiting card](https://ruachstudio.art) · [Latest release: 2.2.2](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.2) · [Our model, the 4.6B v2](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2) · [How it was grown](https://ftw.ruachstudio.art)
 
 [Awesome YUE2](https://github.com/igrbible/Awesome-YUE2): our curated list of everything the YuE2 community has made.
 
-### New in 2.2.1: a version B of every take, designed words on the film
+### New in 2.2.2: old songs brought back, the score changed by your words
 
-Out on 20 December 2026.
+Out on 25 December 2026.
 
-- **Auto-EQ**: a switch under the Style, off by default, makes an equalized version B of each new take beside the untouched A, its preset picked by the style.
-- **The Videographer's designed words**: five looks for the title card, the sung line, the lower third, the section's marker and the end card; the sung word lights up by its own time; Hebrew runs right to left.
-- **A Studio that stays up**: a full graphics card, or a song too long for the engine's cache, fails that one song with its reason, and the queue goes on.
-- **Windows 11 and the Mac (beta)**: the Windows zip is the very build of our Windows 11 soak; the Mac package for Apple Silicon is back as a beta ([#41](https://github.com/igrbible/Ruach_Studio/issues/41)).
+- **Bring songs back from a folder**: name an old Studio's folder and its songs are copied here with their workspaces, ratings and notes. The old folder is never changed.
+- **Change the score by words**: choose some bars, say what should happen there, hear the versions, and keep one or none.
+- **The Trainer in far less of the card**: seven minutes of song on YuE2-RS-FTW-4.6B peak at 14.9 GB where they took 21.3.
+- **New arrangement (experimental)**: your song's chords and sections in another style, with its own voice laid over. Listen before you keep it.
+- **Windows**: the files the Refiner makes from a take play and download again. **Vulkan (beta)**: the sound decoder now stays on the card. If you have an AMD card, [tell us how it does](https://github.com/igrbible/Ruach_Studio/issues/19).
 
-[The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.1) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
+[The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.2) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
 
 ### 2.2.0: YuE2-RS-FTW-4.6B v2 and the 256 chain
 
@@ -28,13 +29,13 @@ Out on 15 December 2026.
 
 [The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.0) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
 
-Earlier releases, 2.1.2 (your own LoRA on our 4.6B, an equalizer in the player) and 2.1.0 (our own model, the default) among them: [all releases](https://github.com/igrbible/Ruach_Studio/releases).
+Earlier releases, [2.2.1](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.1) (Auto-EQ, designed words on the film), 2.1.2 (your own LoRA on our 4.6B, an equalizer in the player) and 2.1.0 (our own model, the default) among them: [all releases](https://github.com/igrbible/Ruach_Studio/releases).
 
-### Tip of the week: let Auto-EQ make a version B
+### Tip of the week: change a score by words
 
-In the Musician, under the Style, turn on **Auto-EQ on denoise**. Each new take then comes with a second, equalized version under the same card, behind its **EQ** button; version A stays the take as it was sung, untouched. The preset follows the word your style ends on, so *christian rock*, *industrial metal* and *jazz ballad* each get their own curve.
+Under the Musician's score, press **Change by words…**. Pick some bars on the engraved score with the mouse, or name a section or a time, and say what should happen there: *a guitar run into the chorus*, *an eight-bar instrumental break*, *richer chords*. The Writer's model writes only those bars, and the Studio checks each answer before you hear it.
 
-For a take you already have, open its menu and choose **EQ Transformation Preview…**: hear every preset on that take and keep the one you like as its version B. The Refiner's **Equalizer** step has the same presets for a stem or a mix.
+Play the versions beside the old bars, take the one you like, and sing the song again. If you change your mind, one step puts the old score back.
 
 ### Our recommendations
 
