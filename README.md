@@ -6,6 +6,8 @@ Songs from words, on your own machine, and a room for the spoken word beside the
 
 [Awesome YUE2](https://github.com/igrbible/Awesome-YUE2): our curated list of everything the YuE2 community has made.
 
+**Support.** The Studio and its models stay free, whether one gives or not; [a gift](https://buy.stripe.com/cNi4gz39t2R77bT6ey67S02) becomes GPU hours and new models, and it is no payment for the weights and no licence to them.
+
 ### New in 2.2.2: old songs brought back, the score changed by your words
 
 Out on 25 December 2026.
