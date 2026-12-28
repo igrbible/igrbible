@@ -2,7 +2,7 @@
 
 Songs from words, on your own machine, and a room for the spoken word beside them. On Linux first; on Windows natively, as a beta; on a Mac as an experiment.
 
-[The Studio](https://github.com/igrbible/Ruach_Studio) · [The Wiki](https://github.com/igrbible/Ruach_Studio/wiki) · [The visiting card](https://ruachstudio.art) · [Latest release: 2.2.2](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.2) · [Our model, the 4.6B v2](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2) · [How it was grown](https://ftw.ruachstudio.art)
+[The Studio](https://github.com/igrbible/Ruach_Studio) · [The Wiki](https://github.com/igrbible/Ruach_Studio/wiki) · [The visiting card](https://ruachstudio.art) · [Latest release: 2.2.3](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.3) · [Our model, the 4.6B v2](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2) · [How it was grown](https://ftw.ruachstudio.art)
 
 Between 2 and 26 December 2026 our 4.6B, v1 and v2 together, was downloaded from Hugging Face more than 140,000 times, and ComfyUI (from 0.48.0, by our [pull request #18125](https://github.com/Comfy-Org/ComfyUI/pull/18125)), audio.cpp and other studios run it too. Next: [FTW 6.3B](https://huggingface.co/goldhub/YuE2-RS-FTW-6.3B), planned for 6 February 2027.
 
@@ -10,17 +10,18 @@ Between 2 and 26 December 2026 our 4.6B, v1 and v2 together, was downloaded from
 
 **Support.** The Studio and its models stay free, whether one gives or not; [a gift](https://buy.stripe.com/cNi4gz39t2R77bT6ey67S02) becomes GPU hours and new models, and it is no payment for the weights and no licence to them.
 
-### New in 2.2.2: old songs brought back, the score changed by your words
+### New in 2.2.3: a radio of your own, a reel of the chorus, stems that hear right
 
-Out on 25 December 2026.
+Out on 28 December 2026.
 
-- **Bring songs back from a folder**: name an old Studio's folder and its songs are copied here with their workspaces, ratings and notes. The old folder is never changed.
-- **Change the score by words**: choose some bars, say what should happen there, hear the versions, and keep one or none.
-- **The Trainer in far less of the card**: seven minutes of song on YuE2-RS-FTW-4.6B peak at 14.9 GB where they took 21.3.
-- **New arrangement (experimental)**: your song's chords and sections in another style, with its own voice laid over. Listen before you keep it.
-- **Windows**: the files the Refiner makes from a take play and download again. **Vulkan (beta)**: the sound decoder now stays on the card. A user's Radeon RX 7900 XTX has sung on it since 2.1.0; if you have an AMD card, [tell us how 2.2.2 does on it](https://github.com/igrbible/Ruach_Studio/issues/19).
+- **The Broadcaster (experimental)**: your marked songs play day and night on up to eight channels, for you, for your home or for the world, on a page of their own and in any radio player. It needs no graphics card and no other program.
+- **The Videographer**: *Reel* cuts the song's strongest part into an upright film with its words, in one press; *Film it for me* asks four questions and makes a first draft of a clip.
+- **Stems are cleaner**: the models that split a song are given the rate they learned at.
+- **Analog Gateway (experimental)**: a take goes out through your own compressor or preamp and comes back lined up to the sample. [What an ART Pro VLA III does](https://github.com/igrbible/Ruach_Studio/blob/main/docs/VLA-III-GOLD-LION.md), measured.
+- **The Guided Tour (experimental)**: a voice walks with you through every room, in English and Russian.
+- **AMD and Intel**: an Intel Arc sings faster; for AMD there are new paths behind a switch, and nobody has measured them yet. If you have a Radeon, [give us an hour of it](https://github.com/igrbible/Ruach_Studio/issues/19).
 
-[The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.2) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
+[The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.3) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
 
 ### 2.2.0: YuE2-RS-FTW-4.6B v2 and the 256 chain
 
@@ -33,13 +34,11 @@ Out on 15 December 2026.
 
 [The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.0) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
 
-Earlier releases, [2.2.1](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.1) (Auto-EQ, designed words on the film), 2.1.2 (your own LoRA on our 4.6B, an equalizer in the player) and 2.1.0 (our own model, the default) among them: [all releases](https://github.com/igrbible/Ruach_Studio/releases).
+Earlier releases, [2.2.2](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.2) (songs brought back from an old folder, a score changed by words, the Trainer in far less of the card), [2.2.1](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.1) (Auto-EQ, designed words on the film), 2.1.2 (your own LoRA on our 4.6B, an equalizer in the player) and 2.1.0 (our own model, the default) among them: [all releases](https://github.com/igrbible/Ruach_Studio/releases).
 
-### Tip of the week: change a score by words
+### Tip of the week: put your songs on the air
 
-Under the Musician's score, press **Change by words…**. Pick some bars on the engraved score with the mouse, or name a section or a time, and say what should happen there: *a guitar run into the chorus*, *an eight-bar instrumental break*, *richer chords*. The Writer's model writes only those bars, and the Studio checks each answer before you hear it.
-
-Play the versions beside the old bars, take the one you like, and sing the song again. If you change your mind, one step puts the old score back.
+Switch the Broadcaster on in **Engine → Defaults → Radio** and its room appears in the bar. Give a channel a name, put a song on it with the headphones on its card in the Librarian, and press the switch: in half a minute the first song sounds. Open the listeners' page in another tab and listen. New songs come round oftener at first, and none returns too soon.
 
 ### Our recommendations
 
