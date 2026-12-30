@@ -8,6 +8,8 @@ Between 2 and 26 December 2026 our 4.6B, v1 and v2 together, was downloaded from
 
 [Awesome YUE2](https://github.com/igrbible/Awesome-YUE2): our curated list of everything the YuE2 community has made.
 
+**📻 Our own radio is on the air: [radio.ruachstudio.art](https://radio.ruachstudio.art/).** Songs on one channel, pure instrumentals on the other, all made with the Studio and sent out from our home by the Broadcaster. Under every song stand its model, decoder and sampler.
+
 **Support.** The Studio and its models stay free, whether one gives or not; [a gift](https://buy.stripe.com/cNi4gz39t2R77bT6ey67S02) becomes GPU hours and new models, and it is no payment for the weights and no licence to them.
 
 ### New in 2.2.3: a radio of your own, a reel of the chorus, stems that hear right
@@ -19,7 +21,7 @@ Out on 28 December 2026.
 - **Stems are cleaner**: the models that split a song are given the rate they learned at.
 - **Analog Gateway (experimental)**: a take goes out through your own compressor or preamp and comes back lined up to the sample. [What an ART Pro VLA III does](https://github.com/igrbible/Ruach_Studio/blob/main/docs/VLA-III-GOLD-LION.md), measured.
 - **The Guided Tour (experimental)**: a voice walks with you through every room, in English and Russian.
-- **AMD and Intel**: an Intel Arc sings faster; for AMD there are new paths behind a switch, and nobody has measured them yet. If you have a Radeon, [give us an hour of it](https://github.com/igrbible/Ruach_Studio/issues/19).
+- **AMD and Intel**: an Intel Arc sings faster; for AMD there are new paths behind a switch: on PrEzi3's Radeon RX 7900 XTX a song at BF16 took 296 s in place of 545. If you have another Radeon, [give us a few minutes of it](https://github.com/igrbible/Ruach_Studio/issues/19).
 
 [The release](https://github.com/igrbible/Ruach_Studio/releases/tag/v2.2.3) · [CHANGELOG](https://github.com/igrbible/Ruach_Studio/blob/main/CHANGELOG.md)
 
@@ -38,7 +40,7 @@ Earlier releases, [2.2.2](https://github.com/igrbible/Ruach_Studio/releases/tag/
 
 ### Tip of the week: put your songs on the air
 
-Switch the Broadcaster on in **Engine → Defaults → Radio** and its room appears in the bar. Give a channel a name, put a song on it with the headphones on its card in the Librarian, and press the switch: in half a minute the first song sounds. Open the listeners' page in another tab and listen. New songs come round oftener at first, and none returns too soon.
+Switch the Broadcaster on in **Engine → Defaults → Radio** and its room appears in the bar. Give a channel a name, put a song on it with the headphones on its card in the Librarian, and press the switch: in half a minute the first song sounds. Open the listeners' page in another tab and listen; [ours](https://radio.ruachstudio.art/) shows what it can sound like. New songs come round oftener at first, and none returns too soon.
 
 ### Our recommendations
 
