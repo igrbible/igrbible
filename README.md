@@ -8,7 +8,7 @@ Between 2 and 26 December 2026 our 4.6B, v1 and v2 together, was downloaded from
 
 [Awesome YUE2](https://github.com/igrbible/Awesome-YUE2): our curated list of everything the YuE2 community has made.
 
-**📻 Our own radio is on the air: [radio.ruachstudio.art](https://radio.ruachstudio.art/).** Songs on one channel, pure instrumentals on the other, all made with the Studio and sent out from our home by the Broadcaster. Under every song stand its model, decoder and sampler.
+**📻 Our own radio is on the air: [radio.ruachstudio.art](https://radio.ruachstudio.art/).** Our songs on one channel, the probes of FTW 4.6B on the other, mostly instrumental, all made with the Studio and sent out from our home by the Broadcaster. Under every song stand its model, decoder and sampler.
 
 **Support.** The Studio and its models stay free, whether one gives or not; [a gift](https://buy.stripe.com/cNi4gz39t2R77bT6ey67S02) becomes GPU hours and new models, and it is no payment for the weights and no licence to them.
 
